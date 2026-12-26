@@ -1,5 +1,5 @@
 Qx
-/pdddk.js
+/pdd.js
  
 840 lines (771 loc) · 31.3 KB
 
@@ -17,7 +17,7 @@ Blame
 ^https:\/\/mobile\.yangkeduo\.com\/ url script-request-header https://raw.githubusercontent.com/donglovexiao/Rewrite/main/token/PDD.js
 
 [task_local]
-18 8 * * * https://raw.githubusercontent.com/donglovexiao/Rewrite/refs/heads/main/token/PDD.js, tag=拼多多打卡, require-devices=18784FD7C73A, enabled=true
+18 8 * * * https://raw.githubusercontent.com/donglovexiao/Rewrite/main/token/PDD.js, tag=拼多多打卡, require-devices=18784FD7C73A, enabled=true
 
 [MITM]
 hostname = m.pinduoduo.net, api.pinduoduo.com, mobile.yangkeduo.com
