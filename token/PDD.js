@@ -12,9 +12,9 @@ Blame
 @Author：TG@ZenMoFiShi
 @Version：1.2.0
 [rewrite_local]
-^https:\/\/m\.pinduoduo\.net\/ url script-request-header https://raw.githubusercontent.com/donglovexiao/Rewrite/refs/heads/main/token/PDD.js
-^https:\/\/api\.pinduoduo\.com\/api\/ url script-request-header https://raw.githubusercontent.com/donglovexiao/Rewrite/refs/heads/main/token/PDD.js
-^https:\/\/mobile\.yangkeduo\.com\/ url script-request-header https://raw.githubusercontent.com/donglovexiao/Rewrite/refs/heads/main/token/PDD.js
+^https:\/\/m\.pinduoduo\.net\/ url script-request-header https://raw.githubusercontent.com/donglovexiao/Rewrite/main/token/PDD.js
+^https:\/\/api\.pinduoduo\.com\/api\/ url script-request-header https://raw.githubusercontent.com/donglovexiao/Rewrite/main/token/PDD.js
+^https:\/\/mobile\.yangkeduo\.com\/ url script-request-header https://raw.githubusercontent.com/donglovexiao/Rewrite/main/token/PDD.js
 
 [task_local]
 18 8 * * * https://raw.githubusercontent.com/donglovexiao/Rewrite/refs/heads/main/token/PDD.js, tag=拼多多打卡, require-devices=18784FD7C73A, enabled=true
